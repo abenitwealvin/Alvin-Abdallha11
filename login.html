@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOGIN FORM</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        
+        .main-container {
+            width: 100%;
+            height: 100vh; 
+            background-image: url(AAA.jpeg);
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        
+        .nav-bar {
+            width: 100%; 
+            height: 50px; 
+            background-color: #f0f0f0;
+            padding: 15px 0;
+            text-align: center;
+        }
+        
+        .nav-bar a {
+            color: darkcyan;
+            text-decoration: none; 
+            margin: 0 15px;
+        }
+        
+        .nav-bar a:hover {
+            text-decoration: underline;
+        }
+        
+        form {
+            display: flex;
+            justify-content: center;
+            margin-top: 50px;
+        }
+        
+        fieldset {
+            width: 350px;
+            padding: 20px;
+            background-size: cover;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 5px;
+            margin-top: 15px;
+        }
+        
+        input {
+            width: 100%;
+            padding: 8px;
+            box-sizing: border-box; 
+        }
+        
+        .mydesc {
+            display: block;
+            margin-bottom: 10px;
+        }
+    label{
+   color:bisque;
+   text-decoration: none;
+
+    }
+    h3{
+ color: bisque;
+ text-decoration: none;
+
+    }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <div class="nav-bar">
+            <a href="Homepage.html">Home</a>
+            <a href="About.html">About us</a>
+            <a href="Services.html">Services</a>
+            <a href="contact.html">Contact us</a>
+            
+        </div>
+        
+        <form method="POST" action="">
+            <fieldset>
+                <legend style="text-align: center;"><h3>Login Form</h3></legend>
+                
+                <label for="fname">Name</label> 
+                <input type="text" id="fname" name="name" autofocus required placeholder="Enter Name">
+                
+                <label for="em">Email:</label>
+                <input type="email" id="em" name="email" required>
+                
+                <label for="pw">Password:</label>
+                <input type="password" id="pw" name="password" required>
+            </fieldset> 
+        </form>
+    </div>
+</body>
+</html>
